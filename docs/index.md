@@ -36,6 +36,6 @@ features:
 
 **[原作者仓库 · tiann/hapi](https://github.com/tiann/hapi)** 是 HAPI 的来源，采用 [AGPL-3.0](https://github.com/tiann/hapi/blob/main/LICENSE)。查阅[官方文档](https://hapi.run/docs/guide/quick-start)了解上游版本。
 
-[DeepSeek Code 分支 · litongjava/hapi](https://github.com/litongjava/hapi) 增加 `dcl` 接入。公开基线 `759d57ca` **不含**本手册标注的 Android 动态选项测试改动。查看[验证范围](/zh/03_ops/02#status)。
+[DeepSeek Code 分支 · litongjava/hapi](https://github.com/litongjava/hapi) 增加 `dcl` 接入。Web 和 Android 的动态模型、强度和权限选择在[功能分支](https://github.com/litongjava/hapi/tree/feat/dcl-app-server)，不在早期基线 `759d57ca`。查看[验证范围](/zh/03_ops/02#status)。
 
 [文档仓库 · deepseek-code-dev/hapi-docs](https://github.com/deepseek-code-dev/hapi-docs) 只维护本手册。本站不是 Hub，不能用于配对。
